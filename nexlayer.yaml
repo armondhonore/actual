@@ -1,0 +1,12 @@
+application:
+  name: actual
+  pods:
+  - name: app
+    image: actualbudget/actual-server:latest
+    path: /
+    servicePorts:
+    - 5006
+    volumes:
+    - name: actual-data
+      mountPath: /data
+      size: 5Gi
